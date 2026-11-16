@@ -441,7 +441,7 @@ def repo_map() -> None:
 
 def reader_path() -> None:
     rows = [
-        (100, SKY, T("Hiring manager", "採用担当"), T("Pictures → metrics → caveats", "図 → 指標 → 制約"), T("15 min", "15分程度")),
+        (100, SKY, T("Quick reviewer", "概要確認"), T("Pictures → metrics → caveats", "図 → 指標 → 制約"), T("15 min", "15分程度")),
         (180, TEAL, T("ML engineer", "機械学習技術者"), T("Smoke test → split audit → code", "動作確認 → 分割監査 → 実装"), T("45 min", "45分程度")),
         (260, AMBER, T("Researcher", "研究者"), T("evaluation_notes → JSON → protocol", "評価ノート → JSON → 評価手順"), T("2 h", "2時間程度")),
     ]

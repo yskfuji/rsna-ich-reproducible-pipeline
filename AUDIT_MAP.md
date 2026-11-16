@@ -1,11 +1,11 @@
 # RSNA 監査マップ
 
-この公開物は RSNA 監査向けに最短導線で整理しています。
+本書は、本リポジトリの公開物を検証する読者のために、確認すべき箇所とその順序を示す。
 
 ## 1. 読む順番
 
 1. `./rsna_ich/AUDIT_GUIDE.md`
-2. `./core/pipeline/README.md`（または `README_en.md`）
+2. `./core/pipeline/README.md`（又は `README_en.md`）
 3. `./core/pipeline/tools/` の監査スクリプト
 
 ## 2. 主な監査ポイント
