@@ -89,7 +89,7 @@ python scripts/check_metric_claims.py
 | 図付き評価ノート | [docs/evaluation_notes_ja.md](docs/evaluation_notes_ja.md) |
 | 英語版入口 | [README.md](README.md) |
 | ポートフォリオ向け入口 | [rsna_ich/README.md](rsna_ich/README.md) |
-| 整合性の監査記録 | [docs/audit/2026-11-repo-integrity.md](docs/audit/2026-11-repo-integrity.md) |
+| 評価と公開物の訂正記録 | [docs/audit/2026-11-evaluation-corrections.md](docs/audit/2026-11-evaluation-corrections.md) |
 
 関連資料：[図索引](docs/visual_index_ja.md) · [APIデモ](docs/api_demo_ja.md) · [再現性点検表](docs/reproducibility_checklist_ja.md) · [CITATION.cff](CITATION.cff) · [ROADMAP.md](ROADMAP.md) · [リリースノート](docs/releases/v0.6.0-rsna_ja.md)
 

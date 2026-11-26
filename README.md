@@ -79,7 +79,7 @@ Full training and evaluation need your own Kaggle download: [core/pipeline/READM
 | Picture-first evaluation notes | [docs/evaluation_notes.md](docs/evaluation_notes.md) |
 | Japanese landing page | [README_ja.md](README_ja.md) |
 | Portfolio entry folder | [rsna_ich/README_en.md](rsna_ich/README_en.md) |
-| Integrity audit | [docs/audit/2026-11-repo-integrity.md](docs/audit/2026-11-repo-integrity.md) |
+| Evaluation corrections (JA) | [docs/audit/2026-11-evaluation-corrections.md](docs/audit/2026-11-evaluation-corrections.md) |
 
 More: [picture-only index](docs/visual_index.md) · [API demo](docs/api_demo.md) · [reproducibility checklist](docs/reproducibility_checklist.md) · [CITATION.cff](CITATION.cff) · [ROADMAP.md](ROADMAP.md) · [release notes](docs/releases/v0.6.0-rsna.md)
 

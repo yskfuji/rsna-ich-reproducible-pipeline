@@ -31,7 +31,7 @@ SECRET = re.compile(
     r"|xox[baprs]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----"
 )
 # Documentation that explains the patient-tag rule itself.
-PATIENT_TAG_ALLOW = {"docs/audit/2026-11-repo-integrity.md", "scripts/check_public_hygiene.py"}
+PATIENT_TAG_ALLOW = {"docs/audit/2026-11-evaluation-corrections.md", "scripts/check_public_hygiene.py"}
 
 # Checked with --no-index: plain check-ignore always reports tracked files as not ignored.
 # The probe is an untracked path, so a new module in the package is covered as well.

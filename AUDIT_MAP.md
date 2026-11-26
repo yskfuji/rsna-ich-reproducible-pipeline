@@ -31,5 +31,4 @@
 
 ## 5. 合格判定
 
-- AC 判定表: `./docs/audit/acceptance_2026-11.md`
-- 整合性監査: `./docs/audit/2026-11-repo-integrity.md`
+- 評価と公開物の訂正記録: `./docs/audit/2026-11-evaluation-corrections.md`
